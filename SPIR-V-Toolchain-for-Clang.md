@@ -197,7 +197,7 @@ Default output name: `test.spv`.
 
 ## File Extensions
 
-**.cl** - OpenCL C/C++ file
+**.cl** - OpenCL C/C++ file.
 
 **.spv** - SPIR-V module/object file or a library (doesn’t have to contain entry points, contains exported and optionally external symbols). Single SPIR-V module/object file corresponds to one .cl source file. Library can be linked from several modules/object files.
 
