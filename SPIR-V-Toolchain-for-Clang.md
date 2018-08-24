@@ -1,16 +1,21 @@
 # Design Ideas: SPIR-V Toolchain for Clang
 This document details the proposal for adding SPIR-V target to Clang and the invocation of the following external tools in the Clang driver:
-SPIRV-LLVM Translator tool that allows to generate portable binaries in [the SPIR-V format](https://www.khronos.org/registry/spir-v/) that can be further used as an input to various proprietary toolchains/backends.
-SPIR-V linker from [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools) for linking SPIR-V object files.
+
+- SPIRV-LLVM Translator tool that allows to generate portable binaries in [the SPIR-V format](https://www.khronos.org/registry/spir-v/) that can be further used as an input to various proprietary toolchains/backends.
+
+- SPIR-V linker from [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools) for linking SPIR-V object files.
 
 This document has been created by the OpenCL Tooling Ecosystem Group of Khronos (contact: _**opencltooling-wgchair@khronos.org**_).
 
 ## Command line interface
 
 Required modifications to the flags that Clang should accept:
-Add triple spirv32-unknown-unknown and spirv64-unknown-unknown (NOTE: it's different to SPIR counterpart spir-unknown-unknown and spir64-unknown-unknown).
-Add new flag --spirv-path=/some/path for specifying the location of all SPIR-V tools and separate paths per tool --spirv-trans-path, --spirv-link-path.
-Add -Xspirv-trans, -Xspirv-link to allow passing flags to the translator and to the linker respectively.
+
+- Add triple `spirv32-unknown-unknown` and `spirv64-unknown-unknown` (NOTE: it's different to SPIR counterpart `spir-unknown-unknown` and `spir64-unknown-unknown`).
+
+- Add new flag `--spirv-path=/some/path` for specifying the location of all SPIR-V tools and separate paths per tool `--spirv-trans-path`, `--spirv-link-path`.
+
+- Add `-Xspirv-trans`, `-Xspirv-link` to allow passing flags to the translator and to the linker respectively.
 
 ## Use cases
 
@@ -193,6 +198,9 @@ Default output name: `test.spv`.
 ## File Extensions
 
 **.cl** - OpenCL C/C++ file
+
 **.spv** - SPIR-V module/object file or a library (doesn’t have to contain entry points, contains exported and optionally external symbols). Single SPIR-V module/object file corresponds to one .cl source file. Library can be linked from several modules/object files.
-**.spt** - SPIR-V assembly
-**.spvbin** - SPIR-V bin (with at least one entry point and no external symbols unless --allow-partial-linkage is passed to the linker)
+
+**.spt** - SPIR-V assembly.
+
+**.spvbin** - SPIR-V bin (with at least one entry point and no external symbols unless --allow-partial-linkage is passed to the linker).
