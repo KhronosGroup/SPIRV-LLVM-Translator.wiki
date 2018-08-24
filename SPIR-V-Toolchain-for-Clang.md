@@ -1,9 +1,9 @@
 # Design Ideas: SPIR-V Toolchain for Clang
-This document details the proposal for adding SPIR-V target to Clang and the invocation of the following external tools in the Clang driver:
+This document details a proposal for adding the SPIR-V target to Clang and the invocation of the following external tools in the Clang driver:
 
-- SPIRV-LLVM Translator tool that allows to generate portable binaries in [the SPIR-V format](https://www.khronos.org/registry/spir-v/) that can be further used as an input to various proprietary toolchains/backends.
+- a SPIRV-LLVM Translator tool that allows to generate portable binaries in [the SPIR-V format](https://www.khronos.org/registry/spir-v/) that can be further used as an input to various proprietary toolchains/backends.
 
-- SPIR-V linker from [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools) for linking SPIR-V object files.
+- the SPIR-V linker from [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools) for linking SPIR-V object files.
 
 This document has been created by the OpenCL Tooling Ecosystem Group of Khronos (contact: _**opencltooling-wgchair@khronos.org**_).
 
