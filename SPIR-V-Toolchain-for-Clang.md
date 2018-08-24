@@ -68,7 +68,7 @@ This will result in the following driver action:
 
 Default output name: `test.bc`.
 
-5. Emit LLVM IR from SPIR-V module(s).
+**5.** Emit LLVM IR from SPIR-V module(s).
 
 `clang test1.spv test2.spv -emit-llvm -c -target spirv-unknown-unknown`
 
