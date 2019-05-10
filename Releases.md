@@ -2,14 +2,17 @@
 
 **release 7.0**
 
-Sources: https://github.com/KhronosGroup/SPIRV-LLVM-Translator/tree/7.0.1-1
-
-Binaries: https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/7.0.1-1
-
-# Upcoming
+To be used with llvm 7.0
+https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/7.0.1-1
 
 **release 8.0**
 
-To be branched: Jan 29
+To be used with llvm 8.0
+https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v8.0.0-1
 
-To be tagged: March 31
+# Upcoming
+
+**release 9.0**
+
+To be branched: Jul 
+To be tagged: Sep
