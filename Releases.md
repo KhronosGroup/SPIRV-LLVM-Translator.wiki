@@ -16,4 +16,4 @@ https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v8.0.0-1
 
 To be branched: Jul 
 
-To be tagged: Aug
+To be tagged: Aug 31
