@@ -26,7 +26,7 @@ To be used with LLVM 7.1.0.
 
 ## [Release 7.0.1](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/7.0.1-1)
 
-To be used with LLVM 7.0.1-1.
+To be used with LLVM 7.0.1.
 
 # Upcoming releases
 
