@@ -33,7 +33,7 @@ https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v7.1.0-1
 To be used with LLVM 7.0.1-1
 https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/7.0.1-1
 
-# Upcoming
+# Upcoming releases
 
 **Release 11.0.0**
 
