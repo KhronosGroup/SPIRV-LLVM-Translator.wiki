@@ -1,24 +1,40 @@
 # Releases
 
-**release 7.0**
+SPIR-V/LLVM translator releases are numbered correspondingly to the LLVM release that they require.
 
-To be used with llvm 7.0
+Note that releases for newer versions of LLVM may have fixes that have not yet been backported to the releases for older versions.
+
+The "master" branch in Git is intended for use with the version of LLVM that is currently under development.
+
+**Release 10.0.0**
+
+To be used with LLVM 10.0.0
+https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v10.0.0
+
+**Release 9.0.1**
+
+To be used with LLVM 9.0.1
+https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v9.0.1-1
+
+**Release 8.0.1 (Update 3)**
+
+To be used with LLVM 8.0.1
+https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v8.0.1-3
+
+**Release 7.1.0**
+
+To be used with LLVM 7.1.0
+https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v7.1.0-1
+
+**Release 7.0.1**
+
+To be used with LLVM 7.0.1-1
 https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/7.0.1-1
-
-**release 8.0**
-
-To be used with llvm 8.0
-https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v8.0.0-1
-
-**release 9.0**
-
-To be used with llvm 9.0
-https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v9.0.0-1
 
 # Upcoming
 
-**release 10.0**
+**Release 11.0.0**
 
-To be branched: end of Jan 
+To be branched: ?
 
-To be tagged: March 07
+To be tagged: ?
