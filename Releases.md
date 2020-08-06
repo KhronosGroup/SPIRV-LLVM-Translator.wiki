@@ -8,30 +8,32 @@ The "master" branch in Git is intended for use with the version of LLVM that is 
 
 # Latest releases
 
-**[Release 10.0.0](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v10.0.0)**
+## [Release 10.0.0](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v10.0.0)
 
 To be used with LLVM 10.0.0.
 
-**[Release 9.0.1](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v9.0.1-1)**
+## [Release 9.0.1](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v9.0.1-1)
 
 To be used with LLVM 9.0.1.
 
-**[Release 8.0.1 (Update 3)](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v8.0.1-3)**
+## [Release 8.0.1 (Update 3)](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v8.0.1-3)
 
 To be used with LLVM 8.0.1.
 
-**[Release 7.1.0](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v7.1.0-1)**
+## [Release 7.1.0](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v7.1.0-1)
 
-To be used with LLVM 7.1.0
+To be used with LLVM 7.1.0.
 
-**[Release 7.0.1](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/7.0.1-1)**
+## [Release 7.0.1](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/7.0.1-1)
 
 To be used with LLVM 7.0.1-1.
 
 # Upcoming releases
 
-**Release 11.0.0**
+## Release 11.0.0
 
 Date of branch creation: 2020 Aug 04.
+
 Branch point: commit 71039dd3c5dbfafab78f6b86a5bb06ba2af93c89.
+
 Scheduled date of tagging for release: ?
