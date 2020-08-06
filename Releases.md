@@ -1,4 +1,4 @@
-# Releases
+# Latest releases
 
 SPIR-V/LLVM translator releases are numbered correspondingly to the LLVM release that they require.
 
