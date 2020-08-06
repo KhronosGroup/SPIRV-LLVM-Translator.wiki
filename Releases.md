@@ -32,6 +32,6 @@ To be used with LLVM 7.0.1-1.
 
 **Release 11.0.0**
 
-To be branched: ?
-
-To be tagged: ?
+Date of branch creation: 2020 Aug 04.
+Branch point: commit 71039dd3c5dbfafab78f6b86a5bb06ba2af93c89.
+Scheduled date of tagging for release: ?
