@@ -1,10 +1,12 @@
-# Latest releases
+# Summary
 
 SPIR-V/LLVM translator releases are numbered correspondingly to the LLVM release that they require.
 
 Note that releases for newer versions of LLVM may have fixes that have not yet been backported to the releases for older versions.
 
 The "master" branch in Git is intended for use with the version of LLVM that is currently under development.
+
+# Latest releases
 
 **Release 10.0.0**
 
