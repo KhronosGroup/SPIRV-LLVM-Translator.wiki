@@ -8,6 +8,10 @@ The "master" branch in Git is intended for use with the version of LLVM that is 
 
 # Latest releases
 
+## [Release 11.0.0](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v11.0.0)
+
+To be used with LLVM 11.0.0.
+
 ## [Release 10.0.0](https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases/tag/v10.0.0)
 
 To be used with LLVM 10.0.0.
@@ -30,10 +34,10 @@ To be used with LLVM 7.0.1.
 
 # Upcoming releases
 
-## Release 11.0.0
+## ?
 
-Date of branch creation: 2020 Aug 04.
+Date of branch creation: ?
 
-Branch point: commit 71039dd3c5dbfafab78f6b86a5bb06ba2af93c89.
+Branch point: commit ?
 
 Scheduled date of tagging for release: ?
