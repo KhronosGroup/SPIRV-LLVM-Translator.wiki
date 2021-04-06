@@ -34,7 +34,15 @@ To be used with LLVM 7.0.1.
 
 # Upcoming releases
 
-## ?
+## 11.1.0
+
+Date of branch creation: ?
+
+Branch point: commit ?
+
+Scheduled date of tagging for release: ?
+
+## 12.0.0
 
 Date of branch creation: ?
 
